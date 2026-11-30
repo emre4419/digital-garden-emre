@@ -118,10 +118,9 @@ button {
   background-color: var(--background-button);
   color: var(--color-button);
   border: var(--button-border) 2px solid;
-  padding: 10px 10px;
-  font-size: 40px;
   cursor: pointer;
   font-family: "Zen Dots";
+  
 }
 
 img {
