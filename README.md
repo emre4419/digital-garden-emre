@@ -59,8 +59,6 @@ Opdracht 1:
 
 MAANDAG 16 NOVEMBER - WERKGROEP:
 
-- We begonnen de les met een stand-up en hierbij moest je vertellen wat je hebt gedaan afgelopen week en waar je tegen aan loopt. Ik was momenteel bij opdracht 2 van de laatste workshop en ik vond het nog moeilijk om zelf de code te bedenken voor de css als je hierbj een opdracht krijgt.
-
 - We hadden best veel huiswerk voor de komende week ik maakte er een lijstje van:
 
 <img width="458" height="63" alt="image" src="https://github.com/user-attachments/assets/4ead1262-40df-4dc6-b45a-763025bbc70c" />
@@ -263,3 +261,29 @@ VIJDAG 27 NOVEMBER - RESTROSPECTIVE:
 - Toen maakte we een retrospective, waarbij we een metafoor moesten schetsen. Mijn metafoor ging over dat je al denkt bij het einde te zijn, maar er nog meer targets zijn die je moet schieten, dus nog 2 sprinten. 
 
 ![alt text](readme-images/retrospective.png)
+
+**SPRINT 2**
+
+- Randvoorwaarden sprint 1 + 2:
+
+- Je website voldoet aan privacy wetgeving: je informeert gebruikers over en vraagt instemming voor het gebruik van hun data.
+
+- Je hebt voor de implementatie van een formulier meerdere richtingen verkend met behulp van schetstechnieken.
+
+- Je website voldoet aan European Accessibility Act (toegankelijkheids­wetgeving): iedereen kan je website gebruiken.
+
+- De HTML van je website is gevalideerd en voldoet aan W3C HTML richtlijnen.
+
+- Je kunt een website met alleen-het-toetsenbord en een screenreader 'bekijken' en bedienen. 
+
+- Jouw website is ook goed met alleen-het-toetsenbord en een screenreader te 'bekijken' en bedienen.
+
+- Je hebt de toegankelijkheid van je website getest en de resultaten gebruikt om een verbeterslag te maken.
+- De basiseisen voor een goede website uit sprint 1 zijn natuurlijk ook nog steeds relevant: je website bestaat uit kleur, vorm/beeld en typografie die passend zijn bij het gekozen onderwerp. - 
+
+- Je hebt aangereikte ontwerpprincipes - als gestalt theorie, visuele hiërarchie, typografie - toegepast. 
+
+- Je website heeft een responsive, grid-based layout en is fluïde. Je website heeft minimaal 2 thema's (bijv. light/dark). 
+
+- Je gebruikt CSS custom-properties voor alle kleuren (en wellicht meer). Je gebruikt @font-face voor lettertypen.
+

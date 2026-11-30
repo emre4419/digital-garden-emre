@@ -56,7 +56,7 @@ html:has( [value="dark-theme"]:checked ) {
 }
 
 label {
-  / font-family: "Zen Dots";
+  font-family: "Zen Dots";
   font-size: smaller;
   color: var(--color);
   display: flex;
