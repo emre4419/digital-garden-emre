@@ -264,6 +264,8 @@ VIJDAG 27 NOVEMBER - RESTROSPECTIVE:
 
 **SPRINT 2**
 
+- MAANDAG 30 NOVEMBER - WERKGROEP:
+
 - Randvoorwaarden sprint 1 + 2:
 
 - Je website voldoet aan privacy wetgeving: je informeert gebruikers over en vraagt instemming voor het gebruik van hun data.
@@ -286,3 +288,19 @@ VIJDAG 27 NOVEMBER - RESTROSPECTIVE:
 - Je website heeft een responsive, grid-based layout en is fluïde. Je website heeft minimaal 2 thema's (bijv. light/dark). 
 
 - Je gebruikt CSS custom-properties voor alle kleuren (en wellicht meer). Je gebruikt @font-face voor lettertypen.
+
+
+- Als eerste opdracht kregen we info over hoe formulieren werken en wat cookies zijn.
+
+![alt text](<readme-images/form code.png>)
+
+![alt text](<readme-images/cookies opdracht.png>)
+
+- Wat zijn HTML landmark role elements: deze elementen markeren de grote structurele gebieden van een pagina. Ze geven structuur aan webcontent en markeren belangrijke secties zodat screenreadergebruikers er via het toetsenbord direct naartoe kunnen springen. Je hebt diverse header-elementen die jij als codeerder moet gebruiken voor een bruikbare, toegankelijke en vooral responsive website. 
+
+- Wat zijn heading elementen en hoe horen deze 'genest' te worden: Wat een heading precies betitelt, hangt af van het parent element waar deze in genest staat: in een header op documentniveau is het de kop van de site zelf, in main is het de kop van díe pagina (niet van de hele site), en binnen article of section is het de kop van die subsectie. Gebruik headings zoals in een tekstverwerker, begin met één h1, gebruik h2 voor subsecties, h3 daarbinnen, en sla geen niveaus over. Elke article of section hoort een kop te hebben, op een enkele uitzondering na.
+
+- Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop: Sinds laatst besloot ik eerst alle cookies gewoon af te wijzen, maar sinds nu, dat ik weet dat het voor andere website gebruikt wordt, ga ik dit voortaan altijd doen.
+
+- Toen ik thuis kwam ging ik mijn momentele idee van mijn website deels uitschetsen, zodat ik een idee had van hoe ik alle elementen op de pagina's kan plaatsen.
+
