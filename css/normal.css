@@ -56,7 +56,7 @@ html:has( [value="dark-theme"]:checked ) {
 }
 
 label {
-  font-family: "Zen Dots";
+  / font-family: "Zen Dots";
   font-size: smaller;
   color: var(--color);
   display: flex;
@@ -67,14 +67,14 @@ label {
   flex-direction: column;
   position: relative;
 
-  @media (width > 40em) {
+  /* @media (width > 40em) { */
 
   }
 
-    @media (width > 60em) {
+    /* @media (width > 60em) { */
 
-  }
-}
+  /* } */
+/* } */
 
 .home-button {
   position: absolute;
