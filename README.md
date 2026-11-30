@@ -304,3 +304,7 @@ VIJDAG 27 NOVEMBER - RESTROSPECTIVE:
 
 - Toen ik thuis kwam ging ik mijn momentele idee van mijn website deels uitschetsen, zodat ik een idee had van hoe ik alle elementen op de pagina's kan plaatsen.
 
+DINSDAG 1 DECEMBER - PRACTICUM FORMULIEREN:
+
+- Dit practicum ging over hoe je nou goed formulieren in je website verwerkt.
+
