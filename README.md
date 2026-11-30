@@ -286,4 +286,3 @@ VIJDAG 27 NOVEMBER - RESTROSPECTIVE:
 - Je website heeft een responsive, grid-based layout en is fluïde. Je website heeft minimaal 2 thema's (bijv. light/dark). 
 
 - Je gebruikt CSS custom-properties voor alle kleuren (en wellicht meer). Je gebruikt @font-face voor lettertypen.
-
