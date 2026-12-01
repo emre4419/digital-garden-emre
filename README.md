@@ -302,9 +302,12 @@ VIJDAG 27 NOVEMBER - RESTROSPECTIVE:
 
 - Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop: Sinds laatst besloot ik eerst alle cookies gewoon af te wijzen, maar sinds nu, dat ik weet dat het voor andere website gebruikt wordt, ga ik dit voortaan altijd doen.
 
-- Toen ik thuis kwam ging ik mijn momentele idee van mijn website deels uitschetsen, zodat ik een idee had van hoe ik alle elementen op de pagina's kan plaatsen.
-
 DINSDAG 1 DECEMBER - PRACTICUM FORMULIEREN:
 
-- Dit practicum ging over hoe je nou goed formulieren in je website verwerkt.
+- Dit practicum ging over hoe je nou goed formulieren in je website verwerkt, ik volgde gewoon de instructies ervan, maar ik ging pas later het mij eigen maken.
 
+![alt text](<readme-images/formulieren opdracht 1.png>)
+
+WOENSDAG 2 DECEMBER - WERKGROEP:
+
+- 
