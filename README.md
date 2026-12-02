@@ -310,4 +310,28 @@ DINSDAG 1 DECEMBER - PRACTICUM FORMULIEREN:
 
 WOENSDAG 2 DECEMBER - WERKGROEP:
 
+- De les begon met een uitleg over wireframes en flowcharts. Ik moest ze combineren bij een website die ik vaak gebruik
+
+![alt text](<readme-images/wireframes amazon.png>)
+
+- Voor de rest gingen we aan de slag met fysieke aandoeningen bij bezoekers en hoe je er rekening mee kan houden.
+
+- Wat is een wireflow en wat heb je er aan: Een wireframe die gebruikt wordt als element in een flowchart, hierdoor kun je gemakkelijk bekijken hoe de pagina er schematisch uitziet en wat de interactieve elementen zijn (dus waar je op klikt en waar dat je brengt).
+
+- Wat zijn dark UX patterns? Geef drie voorbeelden: Misleidende ontwerppatronen, dus  bijvoorbeeld als de website liegt over het aantal producten of de tijd die je ervoor hebt, dit leidt tot FOMO (Fear Of Missing Out). Ook heb je bijvoorbeeld een deel wat de website expres doet om je op de website te houden, meestal met opvallende kleuren/vormen of een beloning.
+
+- Waar moet je als ontwerper rekening mee houden bij het maken van een human consent component: Dat er bezoekers kunnen zijn die een fysieke aandoening hebben, bijvoorbeeld visuele, motorische, cognitieve of zelfs auditieve aandoeningen, waarmee je rekening moet houden (ook officieel volgens de wet). Wat je er bijvoorbeeld tegen kan doen is om een screenreader optimaal te laten werken.
+
+PRACTICUM RESPONSIVE GRIDS EN GRID AREA'S:
+
+- We gingen verder coderen op de les van de media queries, en ik maakte hierbij 3 opdrachten:
+
+![alt text](<readme-images/responsive grids opdracht 1.png>)
+
+![alt text](<readme-images/responsive grids opdracht 2.png>)
+
+![alt text](<readme-images/responsive grids opdracht 3.png>)
+
+VRIJDAG 4 DECEMBER - WERKGROEP:
+
 - 

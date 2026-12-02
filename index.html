@@ -9,18 +9,6 @@
     <title>Digital Garden van Emre</title>
     <link rel="stylesheet" href="./css/normal.css" />
 
-    <label>
-    <input type="radio" name="theme" value="auto-theme" checked> auto
-    </label>
-
-    <label>
-    <input type="radio" name="theme" value="light-theme"> licht
-    </label>
-
-    <label>
-    <input type="radio" name="theme" value="dark-theme">donker
-    </label>
-
     <script
       data-page="https://example.com"
       src="./scripts/main.js"
@@ -29,6 +17,8 @@
   </head>
 
   <body>
+    <header>
+
     <a href="index.html" class="home-button" aria-label="Home">
     <svg xmlns="http://www.w3.org/2000/svg" 
          width="40" height="40" 
@@ -44,13 +34,26 @@
     </svg>
     </a>
 
-    <header>
-      <img src="./images/nintendo logo.png" alt="Het logo van Nintendo">
+    <form>
+      <label>
+      <input type="radio" name="theme" value="auto-theme" checked> auto
+      </label>
+
+      <label>
+      <input type="radio" name="theme" value="light-theme"> licht
+      </label>
+
+      <label>
+      <input type="radio" name="theme" value="dark-theme">donker
+      </label>
+    </form>
+      
     </header>
 
-    <h2>Kies je console!</h2>
-
   <main>
+    <img src="./images/nintendo logo.png" alt="Het logo van Nintendo">
+    <h1>Kies je console!</h1>
+
     <section class="timeline">
     
     <article class="timeline-line"></article>
@@ -111,11 +114,16 @@
       <span>Switch</span>
     </a>
     
+    <a href="#switch 2" class="timeline-item">
+      <span class="timeline-dot"></span>
+      <span>Switch 2</span>
+    </a>
+
     </article>
     </section>
   </main>
   
-  <footer>
+  <!--<footer>
     <nav>
     <ul>
       <li><a href="index.html">Home</a></li>
@@ -140,6 +148,6 @@
     <button type="verstuur">Verstuur</button>
   </form>
 
-  </footer>
+  </footer>-->
   </body>
 </html>
