@@ -127,7 +127,153 @@ h1 {
 
 /* MARK: timeline */
 
-.timeline {
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display:grid;
+	gap:2em;
+	justify-items: start;
+  width: fit-content;
+  margin-inline: auto;
+  color: var(--color);
+  position: relative;
+
+  background-image:
+  linear-gradient(
+	90deg,
+  transparent .75em,
+  var(--color) .75em .85em,
+  transparent .85em
+);
+
+@media (width > 30em) {
+	display:flex;
+  
+  background-image:
+  linear-gradient(
+	transparent .75em,
+  var(--color) .75em .85em,
+	transparent .85em
+	);
+}}
+
+ li {
+  text-decoration: none;
+}
+
+main li:nth-child(1) a::before {
+  background-image: url("../images/nes.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main li:nth-child(2) a::before {
+  background-image: url("../images/gameboy.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main li:nth-child(3) a::before {
+  background-image: url("../images/snes.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main li:nth-child(4) a::before {
+  background-image: url("../images/n64.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main li:nth-child(5) a::before {
+  background-image: url("../images/gameboyadvance.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main li:nth-child(6) a::before {
+  background-image: url("../images/gamecube.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main li:nth-child(7) a::before {
+  background-image: url("../images/ds.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main li:nth-child(8) a::before {
+  background-image: url("../images/wii.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main li:nth-child(9) a::before {
+  background-image: url("../images/3ds.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main li:nth-child(10) a::before {
+  background-image: url("../images/wiiu.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main li:nth-child(11) a::before {
+  background-image: url("../images/switchI.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main li:nth-child(12) a::before {
+  background-image: url("../images/switch2I.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main a {
+	display: flex;
+	gap:.5em;
+  font-family: "Metrophobic";
+  font-weight: 600;
+
+@media (width > 30em) {
+		display: grid;
+	}
+}
+
+main a::before {
+  content: "";
+	display:block;
+  width:1.5em;
+	height:1.5em;
+	border-radius: 50%;
+  justify-content: space-between;
+  font-family: inherit;
+  border: 3px solid var(--background-button);
+  transition: transform 0.2s ease;
+}
+
+main a:hover::before {
+  transform: scale(1.1);
+}
+
+/* .timeline {
   width: 0% 100%;
   max-width: 1500px;
   margin: 50px auto 60px;
@@ -188,7 +334,7 @@ h1 {
 .timeline-item:last-child {
   white-space: nowrap;
   font-size: 11px;
-}
+} */
 
 footer form {
  max-width: 30em;
