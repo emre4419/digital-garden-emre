@@ -1,0 +1,49 @@
+@font-face {
+  font-family:"Zen Dots";
+  src:url("../fonts/ZenDots-Regular.ttf");
+  font-weight: 700;
+  font-style: bold;
+}
+
+@font-face {
+  font-family:"Metrophobic";
+  src:url("../fonts/Metrophobic-Regular.ttf");
+  font-weight: 400;
+  font-style: normal;
+}
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+/* MARK: html en body */
+
+html {
+  min-height: 100%;
+  color-scheme: light dark;
+  --background: light-dark(rgb(255, 0, 0), rgb(0, 0, 0));
+  --color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));
+  --background-button: light-dark(rgb(0, 225, 255), rgb(255, 0, 0));
+  --color-button: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));
+  --button-border: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));
+}
+
+html:has( [value="light-theme"]:checked ) {
+  color-scheme:light;
+}
+
+html:has( [value="dark-theme"]:checked ) {
+  color-scheme:dark;
+}
+
+body {
+  font-family: "Metrophobic";
+  background-image:
+  light-dark(
+  url("../images/background light.svg"), url("../images/background dark.svg"));
+  background-size: 100% auto;
+  background-position: top center;
+  background-repeat: repeat;
+}
