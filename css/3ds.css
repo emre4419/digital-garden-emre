@@ -38,6 +38,51 @@ html:has( [value="dark-theme"]:checked ) {
   color-scheme:dark;
 }
 
+header {
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1em;
+}
+
+header form {
+  display:grid;
+  gap: .5em;
+  padding-right: 1em;
+  transform: translate(-1.55em, 0em);
+}
+
+header label {
+  font-family: "Zen Dots";
+  font-size: .5em;
+  color: var(--color);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  position: relative;
+  align-self: end;
+}
+
+.home-button {
+  width: 55px;
+  height: 55px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.home-button svg {
+  stroke: black;
+}
+
+.home-button:hover {
+  transform: scale(1.1);
+}
+
 body {
   font-family: "Metrophobic";
   background-image:

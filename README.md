@@ -332,6 +332,6 @@ PRACTICUM RESPONSIVE GRIDS EN GRID AREA'S:
 
 ![alt text](<readme-images/responsive grids opdracht 3.png>)
 
-VRIJDAG 4 DECEMBER - WERKGROEP:
+VRIJDAG 4 DECEMBER - POSITION + DIALOGUES:
 
 - 
