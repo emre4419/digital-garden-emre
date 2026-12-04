@@ -85,6 +85,10 @@ header label {
   transform: scale(1.1);
 }
 
+header a {
+ transform: translate(-1.25em, 0em);
+}
+
 body {
   font-family: "Metrophobic";
   background-image:
@@ -163,84 +167,84 @@ ul {
 }
 
 main li:nth-child(1) a::before {
-  background-image: url("../images/nes.png");
+  background-image: url("../images/nes1.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 main li:nth-child(2) a::before {
-  background-image: url("../images/gameboy.png");
+  background-image: url("../images/gameboy1.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 main li:nth-child(3) a::before {
-  background-image: url("../images/snes.png");
+  background-image: url("../images/snes1.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 main li:nth-child(4) a::before {
-  background-image: url("../images/n64.png");
+  background-image: url("../images/n641.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 main li:nth-child(5) a::before {
-  background-image: url("../images/gameboyadvance.png");
+  background-image: url("../images/gameboyadvance1.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 main li:nth-child(6) a::before {
-  background-image: url("../images/gamecube.png");
+  background-image: url("../images/gamecube1.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 main li:nth-child(7) a::before {
-  background-image: url("../images/ds.png");
+  background-image: url("../images/ds1.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 main li:nth-child(8) a::before {
-  background-image: url("../images/wii.png");
+  background-image: url("../images/wii1.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 main li:nth-child(9) a::before {
-  background-image: url("../images/3ds.png");
+  background-image: url("../images/3ds1.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 main li:nth-child(10) a::before {
-  background-image: url("../images/wiiu.png");
+  background-image: url("../images/wiiu1.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 main li:nth-child(11) a::before {
-  background-image: url("../images/switchI.png");
+  background-image: url("../images/switch1.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 main li:nth-child(12) a::before {
-  background-image: url("../images/switch2I.png");
+  background-image: url("../images/switch21.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
