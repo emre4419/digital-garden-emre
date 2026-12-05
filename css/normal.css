@@ -81,10 +81,6 @@ header label {
   stroke: black;
 }
 
-.home-button:hover {
-  transform: scale(1.1);
-}
-
 header a {
  transform: translate(-1.25em, 0em);
 }
@@ -400,3 +396,13 @@ textarea:valid:focus{
 fieldset:valid {
  background: var(lightgreen);
 }
+
+
+/* MARK: NES*/
+
+.nes p {
+  font-family: "Metrophobic";
+  font-size: 1em;
+  padding-right: 2.5em;
+}
+

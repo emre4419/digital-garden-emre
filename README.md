@@ -334,4 +334,6 @@ PRACTICUM RESPONSIVE GRIDS EN GRID AREA'S:
 
 VRIJDAG 4 DECEMBER - POSITION + DIALOGUES:
 
-- 
+![alt text](<readme-images/poistion dialoges opdracht 1.png>)
+
+![alt text](<readme-images/position dialoges opdracht 2.png>)
