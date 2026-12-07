@@ -1,7 +1,7 @@
 @font-face {
   font-family:"Zen Dots";
   src:url("../fonts/ZenDots-Regular.ttf");
-  font-weight: 700;
+  font-weight: 300;
   font-style: bold;
 }
 
@@ -9,6 +9,13 @@
   font-family:"Metrophobic";
   src:url("../fonts/Metrophobic-Regular.ttf");
   font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family:"Silk Screen";
+  src:url("../fonts/Silkscreen-Regular.ttf");
+  font-weight: 300;
   font-style: normal;
 }
 
@@ -22,12 +29,12 @@
 
 html {
   min-height: 100%;
-  color-scheme: light dark;
-  --background: light-dark(rgb(255, 0, 0), rgb(0, 0, 0));
-  --color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));
-  --background-button: light-dark(rgb(0, 225, 255), rgb(255, 0, 0));
-  --color-button: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));
-  --button-border: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));
+  color-scheme:light dark;
+  --background:light-dark(rgb(255, 0, 0), rgb(0, 0, 0));
+  --color:light-dark(rgb(0, 0, 0), rgb(255, 255, 255));
+  --background-button:light-dark(rgb(0, 225, 255), rgb(255, 0, 0));
+  --color-button:light-dark(rgb(0, 0, 0), rgb(255, 255, 255));
+  --button-border:light-dark(rgb(0, 0, 255), rgba(246, 77, 5, 0.922));
 }
 
 html:has( [value="light-theme"]:checked ) {
@@ -37,8 +44,6 @@ html:has( [value="light-theme"]:checked ) {
 html:has( [value="dark-theme"]:checked ) {
   color-scheme:dark;
 }
-
-/* MARK: HEADER */
 
 header {
   display:flex;
@@ -65,6 +70,10 @@ header label {
   gap: 8px;
   position: relative;
   align-self: end;
+}
+
+header span {
+  transform: translate(-0.35em, 0.25em);
 }
 
 .home-button {
@@ -97,37 +106,36 @@ body {
   min-height: 100vh;
   padding-left: 50px;
   padding-top: 20px;
+  color: var(--color);
+  padding-bottom: 2em;
 }
 
 /* MARK: content */
 
-button {
-  background-color: var(--background-button);
-  color: var(--color-button);
-  border: var(--button-border) 2px solid;
-  cursor: pointer;
-  font-family: "Zen Dots";
-}
-
-img {
+main img {
   display: block;
   max-width: 100%;
   width: 800px;
   height: auto;
   margin: 0 auto;
   transform: translate(-1.55em, 0em);
+  padding: 1em;
 }
 
-h1 {
+main h1 {
   font-family: "Zen Dots";
   text-align: center;
   font-size: 1.5em;
   transform: translate(-1em, 0em);
+  color: black;
+  padding-top: 1em;
+  padding-bottom: 2em;
+  color: var(--color);
 }
 
 /* MARK: timeline */
 
-ul {
+main ul {
   list-style: none;
   padding: 0;
   margin: 0;
@@ -148,19 +156,18 @@ ul {
 );
 
 @media (width > 30em) {
-	display:flex;
-  
+  display: flex;
+
   background-image:
   linear-gradient(
-	transparent .75em,
+  transparent .75em,
   var(--color) .75em .85em,
-	transparent .85em
-	);
-}}
+  transparent .85em
+  );
 
- li {
-  text-decoration: none;
-}
+  background-size: calc(100% - 5em) 100%;
+  background-repeat: no-repeat;
+}}
 
 main li:nth-child(1) a::before {
   background-image: url("../images/nes1.png");
@@ -257,6 +264,13 @@ main a {
 	}
 }
 
+main a,
+main a:visited, main a:hover, main a:active {
+  text-decoration: none;
+  color: var(--color);
+  font-family: "Silk Screen";
+}
+
 main a::before {
   content: "";
 	display:block;
@@ -273,130 +287,124 @@ main a:hover::before {
   transform: scale(1.1);
 }
 
-/* .timeline {
-  width: 0% 100%;
-  max-width: 1500px;
-  margin: 50px auto 60px;
-  position: relative;
-  left: -20px;
-}
-
-.timeline-items {
-  display: grid;
-  grid-template-columns: repeat(.25fr, 11);
-  align-items: start;
-}
-
-.timeline-line {
-  position: absolute;
-  height: 3px;
-  background-color: white;
-  left: calc(100% / 24);
-  right: calc(100% / 24);
-  top: 10px;
-  z-index: 0;
-}
-
-.timeline-item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+footer h2 {
+  font-family: "Zen Dots";
+  padding-top: 10em;
   text-align: center;
-  text-decoration: none;
-  color: white;
-  font-family: "Metrophobic";
-  font-size: 12px;
-  gap: 10px;
-  z-index: 1;
-  white-space: nowrap;
-}
+  width: 100%;
 
-.timeline-dot {
-  width: 20px;
-  height: 20px;
-  box-sizing: border-box;
-  background-color:var(--background-button);
-  border: 3px solid white;
-  border-radius: 50%;
-  transition: 0.2s;
-}
+@media (width < 30em) {
+  transform: translate(-1.25em, 0em);
+}}
 
-.timeline-item:hover .timeline-dot {
-  background-color: white;
-  transform: scale(1.15);
-}
+footer form .verstuur {
+  background-color: var(--background-button);
+  color: var(--color-button);
+  border: var(--button-border) 2px solid;
+  cursor: pointer;
+  font-family: "Zen Dots";
 
-.timeline-item:hover .timeline-dot {
-  background-color: var(--background);
-  transform: scale(1.15);
-}
+@media (width < 30em) {
+  transform: translate(-2.6em, 5em);
+}}
 
-.timeline-item:last-child {
-  white-space: nowrap;
-  font-size: 11px;
-} */
+footer {
+padding-top: 10em;
+}
 
 footer form {
- max-width: 30em;
- font-family: system-ui;
- margin-block-end: 1em;
- gap: .25em;
-}
+  max-width: 42em;
+  width: calc(100% - 2em);
+  margin: 0 auto 2em;
+  font-size: 1.1rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: .75em;
+  font-family: "Silk Screen";
 
-label:has(input[type="checkbox"]) {
- display: flex;
- align-items: baseline;
-}
+@media (width < 30em) {
+  transform: translate(-1.55em, 0em);
+}}
 
-textarea {
- field-sizing: content;
- min-height: 10lh;
- padding:  1em;
- caret-color: deeppink;
-}
-
-input, textarea {
- font: inherit;
-}
-
-fieldset {
- border: none;
- padding: 1em;
- background: var(lightpink);
- margin-block-end: 1em;
-}
-
-legend {
-  background: inherit;
+footer form input:not([type="checkbox"]),
+footer form textarea {
+  font-size: 1em;
+  padding: .8em;
+  border: 2px solid var(--background-button);
+  box-sizing: border-box;
   width: 100%;
-  margin: 0 -1em;
-  padding: .5em 1em 0;
+  caret-color: var(--background-button);
+}
+
+footer form input[type="checkbox"] {
+  accent-color: var(--background-button);
+  width: 1.2rem;
+  height: 1.2rem;
+  min-width: 1.2rem;
+  flex: 0 0 1.2rem;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+footer form label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: flex-start;
+  gap: .4em;
+  margin-bottom: .5em;
+  font-family: "Zen Dots";
+}
+
+footer form textarea {
+  min-height: 10lh;
+  resize: vertical;
+}
+
+footer form fieldset {
+  border: none;
+  padding: 1em;
+  background: transparent;
+  margin: 0;
+  box-sizing: border-box;
+  grid-column: 1 / -1;
+}
+
+footer form legend {
   font-weight: bold;
+  width: 100%;
+  padding: .5em 0;
 }
 
-input, fieldset {
- border: 1px solid deeppink;
+footer form fieldset:last-of-type {
+  grid-column: 1;
 }
 
-input:focus, textarea:focus, button:focus{
- outline: .2em solid deeppink;
- outline-offset: .2em;
+footer form button {
+  grid-column: 2;
+  align-self: end;
+  justify-self: end;
+  height: fit-content;
+  margin-bottom: 1em;
+  font-family: 'Silkscreen', sans-serif;
+  font-size: 1rem;
+  padding: .7em 1.2em;
+  border: 1px solid black;
+  background: var(--background-button);
+  cursor: pointer;
 }
 
-input:valid,
-textarea:valid{
- border: 1px solid yellow;
+footer form input:focus, footer form textarea:focus, footer form button:focus {
+  outline: .2em solid var(--background-button);
+  outline-offset: .2em;
 }
 
-input:valid:focus,
-textarea:valid:focus{
- outline: .2em solid yellow;;
+footer form input:not([type="checkbox"]):focus, footer form textarea:focus {
+  background-color: var(--background-button);
+  color: black;
 }
 
-fieldset:valid {
- background: var(lightgreen);
+footer form input:valid:not([type="checkbox"]), footer form textarea:valid {
+  border-color: var(--background-button);
 }
-
 
 /* MARK: NES*/
 
@@ -404,5 +412,9 @@ fieldset:valid {
   font-family: "Metrophobic";
   font-size: 1em;
   padding-right: 2.5em;
+}
+
+.gegevens, .feitjes {
+  color: var(--color);
 }
 

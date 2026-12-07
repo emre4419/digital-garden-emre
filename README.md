@@ -337,3 +337,18 @@ VRIJDAG 4 DECEMBER - POSITION + DIALOGUES:
 ![alt text](<readme-images/poistion dialoges opdracht 1.png>)
 
 ![alt text](<readme-images/position dialoges opdracht 2.png>)
+
+
+MAANDAG 7 DECEMBER - WERKGROEP:
+
+- De bi-weekly geek hebben we gehaald. We hebben meerdere deelvragen bedacht voor de hoofdvraag: "Kan AI het verschil tussen propaganda, informatie en desinformatie?"
+
+![alt text](<readme-images/bi weekly-geek 2.png>)
+
+![alt text](<readme-images/bi-weekly-geek 2 feedback.png>)
+
+- Toen gingen we testen of de screenreader werkte bij mijn digital garden. Opzich kan de tab-elementen en screenreaders bijna alles, alleen was er een probleempje dat er sommige woorden in een andere taal/klank worden uitgesproken. Dus moet ik bij sommige woorden een language element toevoegen en ook de titel veranderen want de screenreader zegt dat ook. Op enter klikken bij de interactieve delen werkt ook.
+
+- Vervolgens gingen we met het toetsenbord de website beheren. Dit lukte mij gewon goed alleen had ik op dit punt niet zoveel.
+
+- Testen met WCAG-checklist, deed ik met Marnie en wat er eigelijk in een notendop uitkwam was dat 
