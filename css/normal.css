@@ -135,7 +135,7 @@ main h1 {
 
 /* MARK: timeline */
 
-main ul {
+ul.tijdlijn {
   list-style: none;
   padding: 0;
   margin: 0;
@@ -310,6 +310,7 @@ footer form .verstuur {
 
 footer {
 padding-top: 10em;
+padding-bottom: 1em;
 }
 
 footer form {
@@ -406,15 +407,57 @@ footer form input:valid:not([type="checkbox"]), footer form textarea:valid {
   border-color: var(--background-button);
 }
 
+.footerlinks {
+  text-align: left;
+  text-decoration: none;
+  border: none;
+}
+
 /* MARK: NES*/
 
 .nes p {
   font-family: "Metrophobic";
   font-size: 1em;
-  padding-right: 2.5em;
+  padding-bottom: 5em;
+  
+@media (width < 30em) {
+  padding-left: 1em;
+  padding-right: 3em;
+}
+
+@media (width > 30em) {
+  padding-left: 5em;
+  padding-right: 7.5em;
+}}
+
+.nes h2 {
+  font-family: "Silk Screen";
+}
+
+@media screen and (min-width: 60em) {
+  .container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: start;
+  }
+}
+
+.container {
+  padding-right: 4em;
+}
+
+.nes li {
+  margin-bottom: 0.5em;
 }
 
 .gegevens, .feitjes {
-  color: var(--color);
+  text-align: left;
+  text-decoration: none;
+  border: none;
 }
 
+.gegevens {
+  padding-left: 1em;
+  padding-right: 3em;
+}
