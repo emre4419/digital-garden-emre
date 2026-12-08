@@ -84,15 +84,17 @@ header span {
   align-items: center;
   justify-content: center;
   border-radius: 8px;
+  transform: translate(-1.25em, 0em);
 }
 
 .home-button svg {
   stroke: black;
 }
 
-header a {
- transform: translate(-1.25em, 0em);
+.home-button:hover {
+  transform: translate(-1.25em, 0em) scale(1.05);
 }
+
 
 body {
   font-family: "Metrophobic";
@@ -289,7 +291,7 @@ main a:hover::before {
 
 footer h2 {
   font-family: "Zen Dots";
-  padding-top: 10em;
+  padding-top: 1em;
   text-align: center;
   width: 100%;
 
@@ -300,9 +302,10 @@ footer h2 {
 footer form .verstuur {
   background-color: var(--background-button);
   color: var(--color-button);
-  border: var(--button-border) 2px solid;
+  border: var(--button-border) 3px solid;
   cursor: pointer;
-  font-family: "Zen Dots";
+  font-family: "Silk Screen";
+  font-weight: bold;
 
 @media (width < 30em) {
   transform: translate(-2.6em, 5em);
@@ -334,7 +337,8 @@ footer form textarea {
   border: 2px solid var(--background-button);
   box-sizing: border-box;
   width: 100%;
-  caret-color: var(--background-button);
+  caret-color: var(--color);
+  font-family: "Zen Dots";
 }
 
 footer form input[type="checkbox"] {
@@ -345,6 +349,7 @@ footer form input[type="checkbox"] {
   flex: 0 0 1.2rem;
   box-sizing: border-box;
   margin: 0;
+  font-family: "Zen Dots";
 }
 
 footer form label:has(input[type="checkbox"]) {
@@ -421,7 +426,6 @@ footer form input:valid:not([type="checkbox"]), footer form textarea:valid {
   padding-bottom: 5em;
   
 @media (width < 30em) {
-  padding-left: 1em;
   padding-right: 3em;
 }
 
@@ -458,6 +462,14 @@ footer form input:valid:not([type="checkbox"]), footer form textarea:valid {
 }
 
 .gegevens {
-  padding-left: 1em;
   padding-right: 3em;
 }
+
+.container > section {
+  background-color: beige;
+  border: 2px solid var(--background-button);
+  border-radius: 10px;
+  padding: 1em;
+  color: black;
+}
+
