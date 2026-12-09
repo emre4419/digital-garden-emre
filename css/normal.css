@@ -448,7 +448,8 @@ footer form input:valid:not([type="checkbox"]), footer form textarea:valid {
 }
 
 .container {
-  padding-right: 4em;
+  padding-right: 3.5em;
+  padding-bottom: 6em;
 }
 
 .nes li {
