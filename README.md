@@ -52,9 +52,6 @@ Opdracht 1:
 
 <img width="553" height="398" alt="image" src="https://github.com/user-attachments/assets/25703874-d71d-49e1-aba5-7846d0f89a01" /> 
 
-<img width="333" height="372" alt="image" src="https://github.com/user-attachments/assets/
-09a190a2-2a2b-463c-9eea-6df68028f08f" />
-
 **SPRINT 1**
 
 MAANDAG 16 NOVEMBER - WERKGROEP:
@@ -349,6 +346,10 @@ MAANDAG 7 DECEMBER - WERKGROEP:
 
 - Toen gingen we testen of de screenreader werkte bij mijn digital garden. Opzich kan de tab-elementen en screenreaders bijna alles, alleen was er een probleempje dat er sommige woorden in een andere taal/klank worden uitgesproken. Dus moet ik bij sommige woorden een language element toevoegen en ook de titel veranderen want de screenreader zegt dat ook. Op enter klikken bij de interactieve delen werkt ook.
 
-- Vervolgens gingen we met het toetsenbord de website beheren. Dit lukte mij gewon goed alleen had ik op dit punt niet zoveel.
+- Vervolgens gingen we met het toetsenbord de website beheren. Dit lukte mij gewoon goed alleen had ik niet zoveel elementen waarop je kon tabben. De elementen die ik had werkte gewoon goed
 
-- Testen met WCAG-checklist, deed ik met Marnie en wat er eigelijk in een notendop uitkwam was dat 
+- Testen met WCAG-checklist, wat er uitkwam was dat de screenreader sommige woorden niet goed uitspreekt, maar wel dat de context, qua links goed verwerkt is in a, form, label etc. Ook moet het HTML-bestand er goed en georganiseerd uitzien met uniek titels per pagina, de titels moest ik nog geven. Vervolgens moest ik nog een visuele swirl geven aan mijn focus element, en voor de rest is dus (bijna alles "tab"-able). Toen ging het over de responsiveness, maar ik vind dat ik dit goed heb herpakt sinds de eerste sprint (waar ik dit nog niet had). Ik maakte gebruik van padding om meer ruimte te geven voor de bezoeker. De header had ik vrijwel alles oke gescoord, dus dat je logische info er in zet en dat je bijvoorbeeld 1 h1 hebt i.p.v. meerdere. Ik gebruikte ul, ol, li voor mijn lijsten en mijn images hebben wel een alt atribuut, maar die zie je niet als je op de website zit. Maar op de afbeedling van de grafiek, heb ik geen alt tekst, of uberhaupt tekst gebruikt. En had ik nog niet goed een skip-link verwerkt in mijn product. Dark-light mode had ik, alleen het kleurencontrast heb ik nog niet goed gedaan, want ik weet nog niet welke andere kleur ik het zou willen geven. Komende dagen ga ik hier nog aan werken.
+
+WOENSDAG 9 DECEMBER: WERKGROEP:
+
+- In deze werkgroep zette ik alle puntjes op de i, door: zowel de context (wsag test grondig afnemen, verdere problemen) als de visuele elementen van mijn digital garden af te ronden, alles wat ik afgelopen sprint heb gedaan goed te vermelden in mijn learning log.

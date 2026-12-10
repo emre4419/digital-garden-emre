@@ -474,3 +474,43 @@ footer form input:valid:not([type="checkbox"]), footer form textarea:valid {
   color: black;
 }
 
+.navigatie {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.navigatie a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: max-content;
+  height: auto;
+  padding: 0.2em 0.5em;
+  margin: 0;
+  line-height: 1;
+  background-color: var(--background-button);
+  color: var(--color-button);
+  border: var(--button-border) 3px solid;
+  text-decoration: none;
+  font-family: "Silk Screen";
+  font-weight: 700;
+  margin-right: 3em;
+}
+
+@media screen and (max-width: 60em) {
+  .navigatie {
+    display: flex;
+    justify-content: center;
+    gap: 1em;
+  }
+
+  .navigatie a {
+    flex: 0 0 auto;
+    padding: .33em .66em;
+    font-size: 12px;
+    text-align: center;
+    white-space: nowrap;
+  }
+}
