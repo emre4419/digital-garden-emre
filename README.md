@@ -259,6 +259,10 @@ VIJDAG 27 NOVEMBER - RESTROSPECTIVE:
 
 ![alt text](readme-images/retrospective.png)
 
+- Tot slot hadden we een voortganggesprekje, waarbij we feedback kregen op wat niet voldoende was.
+
+
+
 **SPRINT 2**
 
 - MAANDAG 30 NOVEMBER - WERKGROEP:
@@ -352,4 +356,21 @@ MAANDAG 7 DECEMBER - WERKGROEP:
 
 WOENSDAG 9 DECEMBER: WERKGROEP:
 
-- In deze werkgroep zette ik alle puntjes op de i, door: zowel de context (wsag test grondig afnemen, verdere problemen) als de visuele elementen van mijn digital garden af te ronden, alles wat ik afgelopen sprint heb gedaan goed te vermelden in mijn learning log.
+- In deze werkgroep zette ik alle puntjes op de i, door: zowel de context (wsag test grondig afnemen, verdere problemen) als de visuele elementen van mijn digital garden af te ronden, alles wat ik afgelopen sprint heb gedaan goed te vermelden in mijn learning log. En deze les deden we het practicum van gister gezamelijk.
+
+VRIJDAG 11 DECEMBER: RETROSPECT:
+
+- De les begon met een zelfevaluatie, waarbij we ons antwoorden moesten baseren op de vorige 2 weken (sprint 2). 
+
+![alt text](<readme-images/zelfevaluatie sprint 2.png>)
+
+- Daarna tijdens de gesprekjes gingen we aan onze retrospect werken waarin we weer gingen schetsen over de afgelopen sprint, en dit keer ging je o.b.v. de piek en dal oefening en metaforen erbij tekenen, jouw retrospect afsluiten.
+
+![alt text](<readme-images/retrospect pagina 1.png>)
+
+![alt text](<readme-images/retrospect pagina 2.png>)
+
+![alt text](<readme-images/retrospect pagina 3.png>)
+
+- Tot waren vandaag de voortgangsgesprekjes, waarbij we van alles af moesten hebben, tot de screenreader en de wcag-lijst, tot alle elementen in je pagina die het moesten doen.
+
