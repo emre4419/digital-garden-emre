@@ -259,9 +259,9 @@ VIJDAG 27 NOVEMBER - RESTROSPECTIVE:
 
 ![alt text](readme-images/retrospective.png)
 
-- Tot slot hadden we een voortganggesprekje, waarbij we feedback kregen op wat niet voldoende was.
+- Tot slot hadden we een voortganggesprekje, waarbij we feedback kregen op wat niet goed was/waar wij verder in moesten werken.
 
-
+![alt text](<readme-images/feedback sprint 1 en 2.png>)
 
 **SPRINT 2**
 
@@ -374,3 +374,4 @@ VRIJDAG 11 DECEMBER: RETROSPECT:
 
 - Tot waren vandaag de voortgangsgesprekjes, waarbij we van alles af moesten hebben, tot de screenreader en de wcag-lijst, tot alle elementen in je pagina die het moesten doen.
 
+![alt text](<readme-images/feedback sprint 1 en 2.png>)
