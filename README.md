@@ -375,3 +375,57 @@ VRIJDAG 11 DECEMBER: RETROSPECT:
 - Tot waren vandaag de voortgangsgesprekjes, waarbij we van alles af moesten hebben, tot de screenreader en de wcag-lijst, tot alle elementen in je pagina die het moesten doen.
 
 ![alt text](<readme-images/feedback sprint 1 en 2.png>)
+
+**SPRINT 3**
+
+MAANDAG 14 DECEMBER - WERKGROEP:
+
+- De laatste sprint is aangebroken, en we gingen in de werkgroep van vandaag: artikelen lezen over typografie en witruimte bij de lay-outs, hierna kregen we een lange introductie tot de opdracht waarbij je een songtekst visueel in je website moest weergeven (eerst gingen we hiervoor een song-tekst kiezen en dan hiervoor 10 schetsen maken van hoe het er ongeveer uit kan komen te zien als typografisch element), tot slot hadden we nog een check-out die we moesten invullen:
+
+- Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben): 
+
+- Kerning: De ruimte tussen twee specifieke letters aanpassen zodat ze visueel goed bij elkaar passen.
+
+- Tracking: De algemene ruimte tussen alle letters in een woord of tekst aanpassen.
+
+- Leading: De verticale afstand tussen twee tekstregels.
+
+- Flush-left: Tekst die links uitgelijnd is en rechts een ongelijke rand heeft.
+
+- Flush-right: Tekst die rechts uitgelijnd is en links een ongelijke rand heeft.
+
+- Centered: Tekst die in het midden is uitgelijnd.
+
+- Justified: Tekst die zowel links als rechts recht uitgelijnd is door de ruimtes tussen woorden aan te passen.
+
+- Indent: Een inspringing aan het begin van een tekstregel of alinea.
+
+- Outdent: Een tekstregel die verder naar buiten staat dan de rest van de alinea.
+
+- Modular scale: Een systeem waarbij verschillende lettergroottes worden bepaald door een vaste verhouding, zodat de typografie samenhangend is.
+
+- Movable type: Losse, verplaatsbare letters die gebruikt worden om teksten te drukken.
+
+- Focus point: Het belangrijkste onderdeel van een ontwerp waar je als eerste aandacht naartoe wordt getrokken.
+
+- Vijf soorten contrast: Verschillen in een ontwerp die onderdelen laten opvallen: groottecontrast, kleurcontrast, vormcontrast, gewichtcontrast (dik en dun) en richtingscontrast.
+
+- Spatial tension: Spanning in een ontwerp die ontstaat door de plaatsing, afstand en verhouding tussen verschillende elementen.
+
+- Wat is jouw ideale regellengte (measure)? Leg uit waarom: 2.0 rem, dat valt precies goed op het oog en dat gebruik in momenteel ook. Hierdoor krijgt je tekst een "informatieve" look en dat is best handig voor mijn digital garden.
+
+- Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom: ik ga voor grootte, want dit creeërt het meest directe en visuele contrast, en valt simpelweg het meest op, en is dus het belangrijkst in mijn ogen. 
+
+- Mijn artikel samengevat:
+
+![alt text](<readme-images/arikel sprint 3.png>)
+
+- Mijn 10 schetsen van de songtekst:
+
+![alt text](<readme-images/schetsen songtekst 1-5.png>)
+
+![alt text](<readme-images/schetsen songtekst 6-10.png>)
+
+![alt text](<readme-images/schetsen songtekst 10-12.png>)
+
+- Ik koos voor het nummer: Let it Happen van Tame Impala, en eerst beluisterde ik het nummer meerdere keren grondig, om de tonen en het ritme als een "wiggle"-lijn op papier te schrijven, zodat ik misschien alvast verder kan kijken wat ik groter/kleiner maak (over typografie of witruimtes of effecten). Ik heb een beetje gespeeld met de groottes van de letters, en de witruimtes bij de tekstblokken. Maar ik heb ook bijvoorbeeld sommige (sleutelwoorden in de zin) totaal een andere vorm gegeven, wat ik dacht dat erbij paste, of gewoon geen woord, maar een icoon gegeven (dat past wel bij het ritme en het liedje).
