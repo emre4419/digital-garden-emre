@@ -422,10 +422,8 @@ MAANDAG 14 DECEMBER - WERKGROEP:
 
 - Mijn 10 schetsen van de songtekst:
 
-![alt text](<readme-images/schetsen songtekst 1-5.png>)
+![alt text](<readme-images/songtext 1-5.png>)
 
-![alt text](<readme-images/schetsen songtekst 6-10.png>)
-
-![alt text](<readme-images/schetsen songtekst 10-12.png>)
+![alt text](<readme-images/songtext 6-10.png>)
 
 - Ik koos voor het nummer: Let it Happen van Tame Impala, en eerst beluisterde ik het nummer meerdere keren grondig, om de tonen en het ritme als een "wiggle"-lijn op papier te schrijven, zodat ik misschien alvast verder kan kijken wat ik groter/kleiner maak (over typografie of witruimtes of effecten). Ik heb een beetje gespeeld met de groottes van de letters, en de witruimtes bij de tekstblokken. Maar ik heb ook bijvoorbeeld sommige (sleutelwoorden in de zin) totaal een andere vorm gegeven, wat ik dacht dat erbij paste, of gewoon geen woord, maar een icoon gegeven (dat past wel bij het ritme en het liedje).
