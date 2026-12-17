@@ -427,3 +427,17 @@ MAANDAG 14 DECEMBER - WERKGROEP:
 ![alt text](<readme-images/songtext 6-10.png>)
 
 - Ik koos voor het nummer: Let it Happen van Tame Impala, en eerst beluisterde ik het nummer meerdere keren grondig, om de tonen en het ritme als een "wiggle"-lijn op papier te schrijven, zodat ik misschien alvast verder kan kijken wat ik groter/kleiner maak (over typografie of witruimtes of effecten). Ik heb een beetje gespeeld met de groottes van de letters, en de witruimtes bij de tekstblokken. Maar ik heb ook bijvoorbeeld sommige (sleutelwoorden in de zin) totaal een andere vorm gegeven, wat ik dacht dat erbij paste, of gewoon geen woord, maar een icoon gegeven (dat past wel bij het ritme en het liedje).
+
+WOENSDAG 16 DECEMBER - VARIABELE FONTS:
+
+- Dit practicum ging over diverse fonts en hoe je die ter plekke kunt aanpassen.
+
+![alt text](<readme-images/variabele fonts opdracht 1.png>)
+
+![alt text](<readme-images/variabele fonts opdracht 2.1.png>)
+
+![alt text](<readme-images/variabele fonts opdracht 2.2.png>)
+
+VRIJDAG 18 DECEMBER - WERKGROEP:
+
+- 
